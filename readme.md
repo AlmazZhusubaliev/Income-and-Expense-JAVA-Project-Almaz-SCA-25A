@@ -4,7 +4,7 @@ A modular Java console application that parses unstructured financial transactio
 
 ## Links
 - [Presentation](https://canva.link/bdzt2ynnmprsf5g)
-- [Video Walkthrough (20 min)](https://canva.link/bdzt2ynnmprsf5g)
+- [Video Walkthrough (20 min)](https://drive.google.com/file/d/1C2HjLwjBT2PKnOCmnByqymuMq1qol4oG/view?usp=sharing)
 
 ## Overview
 
@@ -27,7 +27,7 @@ The project follows a modular design where each responsibility is separated into
 - **Linear Parsing & Aggregation:** Single-pass line processing combined with accumulation loops to compute total income, total outcome, net balance, and flagged/skipped entry counts.
 
 ## Project Structure
-- `src/` — Java source files containing modular functions (`>= 10` functions).
+- `src` — Java source files containing modular functions (`>= 10` functions).
 - `tests_all.txt` — At least 10 input/output test cases (and matching expected outputs) covering normal and edge cases.
 - `README.md` — Project documentation and usage guide.
 
