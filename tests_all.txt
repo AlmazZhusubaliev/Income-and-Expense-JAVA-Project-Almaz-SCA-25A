@@ -1,0 +1,29 @@
+=== TEST 1: Standard income with sign and currency ===
+Received +1500 USD salary from TechCorp
+
+=== TEST 2: Attached currency symbol and negative sign ===
+Coffee -4.50$
+
+=== TEST 3: Reversed word order and KGS ===
+Paid 3500 KGS for internet bill
+
+=== TEST 4: Short income note ===
+Bonus 200 EUR
+
+=== TEST 5: "som" currency and expense keyword ===
+2500 som spent groceries
+
+=== TEST 6: Missing currency and direction (UNKNOWN / INVALID) ===
+Transfer 100
+
+=== TEST 7: Attached "c." symbol and income sign ===
+Freelance payment +8500 c.
+
+=== TEST 8: Missing description (Uncategorized) ===
++500 USD
+
+=== TEST 9: Missing numeric amount (Warning) ===
+Paid for taxi in USD
+
+=== TEST 10: Edge cases - extra spaces, zero, decimal comma ===
+   Bought   0,00   RUB   test item

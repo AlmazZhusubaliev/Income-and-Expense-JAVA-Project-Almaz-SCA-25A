@@ -1,0 +1,17 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME] | Amount: 1500,00 USD (130500,00 KGS) | Note: from TechCorp
+2. [EXPENSE] | Amount: 4,50 USD (391,50 KGS) | Note: Coffee
+3. [EXPENSE] | Amount: 3500,00 KGS (3500,00 KGS) | Note: for internet bill
+4. [INCOME] | Amount: 200,00 EUR (19000,00 KGS) | Note: Uncategorized
+5. [EXPENSE] | Amount: 2500,00 KGS (2500,00 KGS) | Note: groceries
+6. [UNKNOWN] | Amount: 100,00 ??? (INVALID) | Note: Transfer [Warning: Missing direction; Missing currency]
+7. [INCOME] | Amount: 8500,00 KGS (8500,00 KGS) | Note: Freelance payment
+8. [INCOME] | Amount: 500,00 USD (43500,00 KGS) | Note: Uncategorized
+9. [EXPENSE] | Amount: N/A (INVALID) | Note: for taxi in [Warning: Missing amount]
+10. [EXPENSE] | Amount: 0,00 RUB (0,00 KGS) | Note: test item
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income: 201500,00 KGS
+Total Outcome: 6391,50 KGS
+Net Balance: +195108,50 KGS
+Skipped/Flagged Entries: 2
